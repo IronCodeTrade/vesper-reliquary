@@ -2,7 +2,7 @@
 
 A playable 3D browser game for the **Z-Axis Awards** (Meshy), **Gaming** track.
 
-**Play in the browser:** see the live demo link below (once published).
+**Play in the browser:** https://vesper-reliquary.vercel.app
 **Source:** https://github.com/IronCodeTrade/vesper-reliquary
 
 The floating isles of Vesper have gone dark. You are the Lantern-Bearer, a hooded warden carrying a brass lantern. Twelve gilded star-seeds have fallen across four outer isles joined to the heart isle by narrow bridges. Gather them, carry at most three at a time, and bring them home to the Celestial Reliquary at the centre. Each seed returned makes the reliquary burn brighter. Frostveil Lantern Wraiths patrol the bridges and chase you; a touch drains your lantern and knocks a carried seed loose, but the seed falls nearby, so the night can still be finished. Dash with Shift to slip past them. Return all twelve seeds and the night is won; if the lantern goes out, it is lost.

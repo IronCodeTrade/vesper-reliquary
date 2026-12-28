@@ -1,6 +1,6 @@
 # Z-Axis Awards — submission draft (NOT submitted)
 
-Status: draft for Krzysztof's review. Nothing has been submitted, published or deployed.
+Status: draft for Krzysztof's review. The game is published on GitHub and deployed on Vercel; the Z-Axis Awards form has not been submitted.
 Deadline: 24 January 2027, 23:59 UTC (25 January 2027, 00:59 CET).
 
 ---
@@ -83,5 +83,6 @@ Meshy is central to the look of the game: every character, enemy, collectible an
 
 ## Links (optional fields)
 
-- Playable demo link: not published yet (would need hosting and Krzysztof's approval).
-- Model files: `public/models/*.glb` (optimised), originals in `models-raw/`.
+- Playable demo link: https://vesper-reliquary.vercel.app (public, verified HTTP 200, all six Meshy models load, 0 console errors)
+- Source code repository: https://github.com/IronCodeTrade/vesper-reliquary (public, verified HTTP 200)
+- Model files: `public/models/*.glb` (optimised, in the repository)
